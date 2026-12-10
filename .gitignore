@@ -218,3 +218,22 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# ==========================================
+# Telco Customer Churn Project
+# ==========================================
+
+# macOS system files
+.DS_Store
+
+# Local VS Code settings
+.vscode/
+
+# Additional environment files
+.env.*
+
+# Raw customer dataset
+data/*.csv
+
+# Internal project instructions
+UPLOAD_INSTRUCTIONS.md
